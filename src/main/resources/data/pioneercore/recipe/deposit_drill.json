@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "pioneercore:iron_plate"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    },
+    "K": {
+      "item": "minecraft:iron_pickaxe"
+    }
+  },
+  "pattern": [
+    "PRP",
+    "PCP",
+    " K "
+  ],
+  "result": {
+    "count": 1,
+    "id": "pioneercore:deposit_drill"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "pioneercore:bolts"
+    },
+    "P": {
+      "item": "pioneercore:iron_plate"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "F": {
+      "item": "pioneercore:fabricator"
+    }
+  },
+  "pattern": [
+    "BPB",
+    "RFR",
+    "BPB"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pioneercore:assembler"
+  }
+}

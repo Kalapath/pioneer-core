@@ -1,0 +1,21 @@
+{
+  "type": "pioneercore:machining",
+  "machine": "assembler",
+  "tier": 2,
+  "inputs": [
+    {
+      "item": "pioneercore:iron_rod",
+      "count": 3
+    },
+    {
+      "item": "pioneercore:bolts",
+      "count": 12
+    }
+  ],
+  "result": {
+    "id": "pioneercore:drive_rotor",
+    "count": 1
+  },
+  "time": 100,
+  "power": 12
+}

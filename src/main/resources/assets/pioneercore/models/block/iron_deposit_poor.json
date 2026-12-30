@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "pioneercore:block/iron_deposit_poor"
+  }
+}

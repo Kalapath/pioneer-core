@@ -1,0 +1,17 @@
+{
+  "type": "pioneercore:machining",
+  "machine": "fabricator",
+  "tier": 1,
+  "inputs": [
+    {
+      "item": "pioneercore:iron_rod",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pioneercore:bolts",
+    "count": 4
+  },
+  "time": 40,
+  "power": 4
+}

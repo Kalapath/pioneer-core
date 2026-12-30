@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "richness=poor": {
+      "model": "pioneercore:block/coal_deposit_poor"
+    },
+    "richness=normal": {
+      "model": "pioneercore:block/coal_deposit_normal"
+    },
+    "richness=rich": {
+      "model": "pioneercore:block/coal_deposit_rich"
+    }
+  }
+}

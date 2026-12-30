@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "pioneercore:iron_deposit",
+    "pioneercore:copper_deposit",
+    "pioneercore:coal_deposit"
+  ],
+  "step": "local_modifications"
+}

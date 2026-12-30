@@ -1,0 +1,17 @@
+{
+  "type": "pioneercore:machining",
+  "machine": "fabricator",
+  "tier": 0,
+  "inputs": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pioneercore:iron_rod",
+    "count": 2
+  },
+  "time": 40,
+  "power": 4
+}

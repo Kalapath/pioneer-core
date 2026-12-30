@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "pioneercore:block/fabricator_front",
+    "side": "pioneercore:block/fabricator_side",
+    "top": "pioneercore:block/machine_top",
+    "bottom": "pioneercore:block/machine_bottom"
+  }
+}

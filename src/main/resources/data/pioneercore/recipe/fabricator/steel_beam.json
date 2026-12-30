@@ -1,0 +1,17 @@
+{
+  "type": "pioneercore:machining",
+  "machine": "fabricator",
+  "tier": 2,
+  "inputs": [
+    {
+      "item": "pioneercore:steel_ingot",
+      "count": 2
+    }
+  ],
+  "result": {
+    "id": "pioneercore:steel_beam",
+    "count": 1
+  },
+  "time": 60,
+  "power": 8
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "pioneercore:conveyor"
+    },
+    "S": {
+      "item": "pioneercore:steel_beam"
+    },
+    "M": {
+      "item": "pioneercore:compact_motor"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "SMS",
+    "CCC"
+  ],
+  "result": {
+    "count": 6,
+    "id": "pioneercore:fast_conveyor"
+  }
+}

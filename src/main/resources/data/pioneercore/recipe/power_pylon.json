@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "W": {
+      "item": "pioneercore:copper_wire"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    " W ",
+    " I ",
+    " I "
+  ],
+  "result": {
+    "count": 2,
+    "id": "pioneercore:power_pylon"
+  }
+}

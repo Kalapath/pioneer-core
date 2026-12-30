@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "pioneercore:block/command_terminal_front",
+    "side": "pioneercore:block/splitter_side",
+    "top": "pioneercore:block/command_terminal_top",
+    "bottom": "pioneercore:block/machine_bottom"
+  }
+}

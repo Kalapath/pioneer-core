@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "pioneercore:iron_plate"
+    },
+    "C": {
+      "item": "pioneercore:conveyor"
+    }
+  },
+  "pattern": [
+    "PCP",
+    "PCP",
+    "PCP"
+  ],
+  "result": {
+    "count": 3,
+    "id": "pioneercore:conveyor_lift"
+  }
+}

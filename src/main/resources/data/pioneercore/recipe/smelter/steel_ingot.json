@@ -1,0 +1,21 @@
+{
+  "type": "pioneercore:machining",
+  "machine": "smelter",
+  "tier": 2,
+  "inputs": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 1
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pioneercore:steel_ingot",
+    "count": 1
+  },
+  "time": 60,
+  "power": 8
+}

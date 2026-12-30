@@ -1,0 +1,17 @@
+{
+  "type": "pioneercore:machining",
+  "machine": "fabricator",
+  "tier": 0,
+  "inputs": [
+    {
+      "item": "minecraft:copper_ingot",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pioneercore:copper_wire",
+    "count": 2
+  },
+  "time": 30,
+  "power": 4
+}

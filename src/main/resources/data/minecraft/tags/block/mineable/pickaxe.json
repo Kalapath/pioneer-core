@@ -1,0 +1,15 @@
+{
+  "values": [
+    "pioneercore:command_terminal",
+    "pioneercore:deposit_drill",
+    "pioneercore:arc_smelter",
+    "pioneercore:fabricator",
+    "pioneercore:assembler",
+    "pioneercore:combustion_generator",
+    "pioneercore:power_pylon",
+    "pioneercore:conveyor",
+    "pioneercore:fast_conveyor",
+    "pioneercore:conveyor_lift",
+    "pioneercore:splitter"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "pioneercore:block/fast_conveyor"
+    },
+    "facing=east": {
+      "model": "pioneercore:block/fast_conveyor",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "pioneercore:block/fast_conveyor",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "pioneercore:block/fast_conveyor",
+      "y": 270
+    }
+  }
+}

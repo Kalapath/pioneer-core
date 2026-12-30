@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "pioneercore:iron_plate"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "item": "minecraft:copper_ingot"
+    }
+  },
+  "pattern": [
+    "PFP",
+    "PRP",
+    "CCC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "pioneercore:combustion_generator"
+  }
+}

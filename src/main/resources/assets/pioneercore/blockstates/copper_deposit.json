@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "richness=poor": {
+      "model": "pioneercore:block/copper_deposit_poor"
+    },
+    "richness=normal": {
+      "model": "pioneercore:block/copper_deposit_normal"
+    },
+    "richness=rich": {
+      "model": "pioneercore:block/copper_deposit_rich"
+    }
+  }
+}

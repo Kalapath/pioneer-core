@@ -1,0 +1,21 @@
+{
+  "type": "pioneercore:machining",
+  "machine": "assembler",
+  "tier": 3,
+  "inputs": [
+    {
+      "item": "pioneercore:logic_board",
+      "count": 2
+    },
+    {
+      "item": "pioneercore:steel_beam",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "pioneercore:guidance_unit",
+    "count": 1
+  },
+  "time": 160,
+  "power": 20
+}

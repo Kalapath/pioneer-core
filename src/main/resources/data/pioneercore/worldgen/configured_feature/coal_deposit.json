@@ -1,0 +1,11 @@
+{
+  "type": "pioneercore:deposit",
+  "config": {
+    "state": {
+      "Name": "pioneercore:coal_deposit",
+      "Properties": {
+        "richness": "normal"
+      }
+    }
+  }
+}

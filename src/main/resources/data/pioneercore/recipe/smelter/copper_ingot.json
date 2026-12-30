@@ -1,0 +1,17 @@
+{
+  "type": "pioneercore:machining",
+  "machine": "smelter",
+  "tier": 0,
+  "inputs": [
+    {
+      "item": "minecraft:raw_copper",
+      "count": 1
+    }
+  ],
+  "result": {
+    "id": "minecraft:copper_ingot",
+    "count": 1
+  },
+  "time": 40,
+  "power": 4
+}
